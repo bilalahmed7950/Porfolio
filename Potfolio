@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bilal | Portfolio</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+    body { background: #0f172a; color: #e5e7eb; line-height: 1.6; }
+    header { background: #020617; padding: 20px; position: sticky; top: 0; }
+    nav { display: flex; justify-content: space-between; align-items: center; }
+    nav h1 { color: #38bdf8; }
+    nav ul { list-style: none; display: flex; gap: 20px; }
+    nav ul li a { color: #e5e7eb; text-decoration: none; }
+    nav ul li a:hover { color: #38bdf8; }
+
+    section { padding: 60px 20px; max-width: 1000px; margin: auto; }
+    .hero { text-align: center; }
+    .hero h2 { font-size: 36px; margin-bottom: 10px; }
+    .hero span { color: #38bdf8; }
+
+    .skills, .projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; }
+    .card { background: #020617; padding: 20px; border-radius: 10px; text-align: center; }
+    .card:hover { transform: translateY(-5px); transition: 0.3s; }
+
+    footer { background: #020617; text-align: center; padding: 20px; margin-top: 40px; }
+    button { background: #38bdf8; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer; }
+    button:hover { background: #0ea5e9; }
+  </style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <h1>Bilal</h1>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Hi, I'm <span>Muhammad Bilal</span></h2>
+  <p>Frontend Developer & MS Office Expert</p>
+</section>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>
+    I am a beginner to intermediate web developer with skills in HTML, CSS and JavaScript.
+    I also have strong command on MS Word, MS Excel and MS PowerPoint.
+    I love creating clean and responsive websites.
+  </p>
+</section>
+
+<section id="skills">
+  <h2>My Skills</h2>
+  <div class="skills">
+    <div class="card">HTML</div>
+    <div class="card">CSS</div>
+    <div class="card">JavaScript</div>
+    <div class="card">MS Word</div>
+    <div class="card">MS Excel</div>
+    <div class="card">MS PowerPoint</div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="projects">
+    <div class="card">Portfolio Website</div>
+    <div class="card">Aptech</div>
+    <div class="card">Blog Website</div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact Me</h2>
+  <p>Email: yourmail@example.com</p>
+  <button onclick="sayHello()">Say Hello</button>
+</section>
+
+<footer>
+  <p>© 2026 Muhammad Bilal. All Rights Reserved.</p>
+</footer>
+
+<script>
+  function sayHello() {
+    alert("Thanks for visiting my portfolio!");
+  }
+</script>
+
+</body>
+</html>
